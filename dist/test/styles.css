@@ -1,0 +1,11 @@
+.standalone-test .quiz-brand { background: var(--sage); border-bottom: 1px solid var(--line); }
+.standalone-test .quiz-brand a { display: flex; align-items: center; gap: .65rem; width: fit-content; min-height: 44px; margin-inline: auto; padding: .5rem 1rem; color: var(--ink); text-decoration: none; }
+.standalone-test .quiz-brand a:hover { text-decoration: underline; }
+.standalone-test .quiz-brand img { width: 44px; height: auto; }
+.standalone-test .quiz-content { width: min(48rem, calc(100% - 2rem)); margin-inline: auto; padding-block: clamp(1.5rem, 5vw, 3rem); }
+.standalone-test h1 { font-size: clamp(1.85rem, 5vw, 3rem); color: var(--green); }
+.standalone-test fieldset { min-width: 0; margin: 0; padding: .5rem .65rem .75rem; border: 1px solid var(--line); }
+.standalone-test legend { padding-inline: .25rem; color: var(--green); font-weight: 600; }
+.standalone-test button { font: inherit; cursor: pointer; }
+.standalone-test .test-footer { margin-top: 1.5rem; padding-inline: 0; flex-wrap: wrap; }
+.standalone-test #result-title { font: 500 1.65rem/1.23 var(--serif); color: var(--green); }
