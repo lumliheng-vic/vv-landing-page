@@ -474,3 +474,39 @@ button.button { border: 0; text-align: left; }
   #contact .contact-logo { width: min(100%, 136px); }
   #contact .contact-invitation { justify-self: center; }
 }
+
+/* V12 review: real activity photographs; no venue gallery. */
+.activity-moments { grid-column: 1 / -1; min-width: 0; padding-top: .4rem; }
+.activity-moments h3 { font-size: 1rem; margin: 0 0 1rem; letter-spacing: .08em; color: var(--green); }
+.activity-photo-row { display: grid; grid-template-columns: 1.6fr .75fr 1fr; gap: 1.2rem; align-items: start; }
+.activity-photo, .service-activity-photo { margin: 0; min-width: 0; }
+.activity-photo img { display: block; width: 100%; height: 240px; object-fit: cover; border-radius: 3px; }
+.activity-photo-0 img { object-position: center top; }
+@media (min-width: 48.01rem) { .about { row-gap: 2rem; } }
+.activity-photo-1 img { object-position: center top; }
+.activity-photo-2 img { object-position: center 20%; }
+.activity-photo figcaption, .service-activity-photo figcaption { font-size: .82rem; color: var(--muted); line-height: 1.7; margin-top: .65rem; }
+.service-activity-photo { margin-top: 1.5rem; max-width: 320px; }
+.service-activity-photo img { display: block; width: 100%; height: auto; border-radius: 3px; }
+@media(max-width: 48rem) {
+ .activity-photo-row { grid-template-columns: 1fr 1fr; gap: 1.2rem .85rem; }
+ .activity-photo-0 { grid-column: 1 / -1; }
+ .activity-photo-0 img { height: auto; aspect-ratio: 4 / 3; }
+ .activity-photo-1 img, .activity-photo-2 img { height: auto; aspect-ratio: 3 / 4; }
+ .activity-photo-2 img { object-position: center top; }
+ .activity-photo figcaption { font-size: .78rem; }
+}
+
+/* V13 review: supportive, ungated result and clear optional next step. */
+#test-result .result-support { font-size: 1.05rem; line-height: 1.85; margin: .85rem 0 1.25rem; }
+#test-result .result-reflection { padding-block: 1rem; border-block: 1px solid var(--line); }
+#test-result .result-caption { color: var(--green); font-size: .85rem; font-weight: 600; margin: 0 0 .45rem; }
+#test-result #result-description { margin: 0; font-size: 1rem; line-height: 1.8; }
+#test-result .result-next-step { margin-block: 1.35rem 1rem; }
+#test-result .result-next-step h4 { font-size: 1.08rem; color: var(--green); margin: 0 0 .55rem; }
+#test-result .result-next-step p { margin: 0 0 .65rem; line-height: 1.8; }
+#test-result .result-encouragement { color: var(--green); }
+#test-result .questionnaire-whatsapp { max-width: 100%; min-height: 48px; white-space: normal; text-align: center; line-height: 1.6; padding: .8rem 1rem; }
+#test-result .result-permission { font-size: .9rem; margin: .65rem 0 0; color: var(--muted); }
+#test-result .send-reminder { font-size: .88rem; margin: 1rem 0 .35rem; }
+#test-result .send-reminder + .note { margin-top: 0; font-size: .85rem; }
